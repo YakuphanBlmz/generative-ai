@@ -409,3 +409,4 @@ Segment Anything Model (SAM), **genellenebilir görüntü segmentasyonunda** an�
 
 
 
+
