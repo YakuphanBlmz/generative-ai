@@ -148,3 +148,4 @@ print(f"Çıktı bölümü şekli (Output partition shape): {output_tensor.shape
 
 ### 5. Sonuç
 Megatron-LM, yüksek performanslı dağıtık derin öğrenme alanında kritik bir kilometre taşı oluşturmuştur. Tensör, boru hattı ve sıra paralelliğini ustaca birleştiren bu çerçeve, araştırmacıların ve uygulayıcıların transformer modellerini önceki donanım kısıtlamalarının ötesine taşımasını sağlamaktadır. Bu dağıtık ilkeleri anlamak, gezegen ölçeğinde çalışabilen son teknoloji ürünü üretken yapay zeka sistemleri tasarlamayı amaçlayan herkes için esastır.
+
