@@ -94,3 +94,4 @@ print("XOR Girdileri ve Çıktıları analiz için başlatıldı.")
 ## 5. Sonuç
 XOR problemi, makine öğrenimi ve üretken yapay zekânın evriminde kritik bir tarihsel ders niteliği taşımaktadır. Yeterli teorik derinliğe sahip olmayan basit modellere aşırı güvenmenin durgunluğa yol açabileceğini göstermiştir. Çok katmanlı algılayıcılar, geri yayılım (backpropagation) ve doğrusal olmayan aktivasyon fonksiyonları ile elde edilen XOR ikileminin nihai çözümü, günümüzdeki üretken sistemlere güç veren modern derin öğrenme mimarilerinin önünü açmıştır.
 
+
