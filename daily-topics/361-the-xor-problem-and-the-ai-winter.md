@@ -97,3 +97,4 @@ XOR problemi, makine öğrenimi ve üretken yapay zekânın evriminde kritik bir
 
 
 
+
