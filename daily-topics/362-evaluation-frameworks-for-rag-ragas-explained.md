@@ -143,3 +143,4 @@ print(result)
 
 ### 5. Sonuç
 Üretken yapay zeka olgunlaştıkça, dağıtılan uygulamaların güvenilirliği ve emniyeti sistematik, ölçülebilir değerlendirmelere dayanmaktadır. **RAGAS**, Bilgi Tabanlı Üretim sistemlerini teşhis etmek ve optimize etmek için sağlam, prensipli ve ölçeklenebilir bir çerçeve sağlar. Performansı **sadakat**, **yanıt alakalılığı**, **bağlam kesinliği** ve **bağlam geri çağırma** gibi farklı metrikler halinde ayrıştırarak, geliştiriciler hataların erişim aşamasından mı yoksa üretim aşamasından mı kaynaklandığına dair eyleme geçirilebilir içgörüler elde eder. Bu tür titiz değerlendirme metodolojilerini benimsemek, RAG geliştirmeyi ampirik bir deneme-yanılma sürecinden öngörülebilir, mühendislik disiplinine sahip bir çabaya dönüştürür ve nihayetinde üretim düzeyindeki yapay zeka sistemlerinde daha yüksek sadakat ve güvenilirlik sağlar.
+
