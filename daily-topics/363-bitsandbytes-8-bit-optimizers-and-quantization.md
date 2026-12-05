@@ -152,3 +152,4 @@ print(tokenizer.decode(outputs[0], skip_special_tokens=True))
 Sonuç olarak, **BitsAndBytes**, üretken yapay zekanın demokratikleştirilmesi ve verimliliğinde kritik bir dönüm noktasını temsil eder. **8-bit nicemleme** ve **blok tabanlı optimize edilmiş durumlar** titizlikle uygulanarak, çerçeve model ölçeğini donanım kısıtlamalarından başarıyla ayırır. Dinamik nicemli nicemleme ve karma hassasiyetli sayısal kararlılıktaki teorik gelişmeler, sıkıştırmanın model doğruluğunda büyük bir düşüş pahasına gelmemesini sağlar. Üretken modeller parametre sayısında büyümeye devam ettikçe, BitsAndBytes gibi temel kütüphaneler, teorik model kapasitesi ile pratik ve sürdürülebilir donanım dağıtımı arasındaki boşluğu kapatmak için vazgeçilmez olmaya devam edecektir.
 
 
+
