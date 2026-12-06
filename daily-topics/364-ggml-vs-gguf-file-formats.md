@@ -135,3 +135,4 @@ def gguf_meta_verilerini_oku(dosya_yolu):
 
 
 
+
