@@ -141,3 +141,4 @@ input_label = torch.tensor([1])
 ### 5. Sonuç
 Segment Anything Modeli (SAM), bilgisayarla görme alanında parçalanmış, göreve özel bölümleme modellerinden birleşik, komut odaklı temel mimarilere doğru bir paradigma değişimini temsil eder. Son derece ölçeklenebilir bir görüntü kodlayıcı, esnek bir komut istemi kodlayıcı ve verimli bir maske kod çözücüyü birleştiren SAM, çeşitli görsel alanlarda olağanüstü sıfır-atış genellemesi elde eder. Üretken Yapay Zeka ekosistemi gelişmeye devam ettikçe, SAM gibi modeller kritik uzamsal akıl yürütme katmanları olarak hizmet edecek ve robotik, artırılmış gerçeklik, otomatik görüntü düzenleme ve bilimsel veri analizinde gelişmiş uygulamaları mümkün kılacaktır.
 
+
