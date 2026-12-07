@@ -149,3 +149,4 @@ Segment Anything Modeli (SAM), bilgisayarla görme alanında parçalanmış, gö
 
 
 
+
