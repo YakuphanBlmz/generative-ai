@@ -138,3 +138,4 @@ output_image.save("generated_result.png")
 **ControlNet**, kontrol edilebilir üretken modelleme alanında önemli bir kilometre taşını temsil eder. Uzamsal koşullandırma mekanizmasını temel metinden görsele ağırlıklarından ayırarak ve kararlı optimizasyon için sıfır evrişimleri kullanarak, uygulayıcıların yayılma modellerini benzeri görülmemiş bir hassasiyetle yönlendirmesini sağlar. Modüler doğası, farklı koşullandırma girdilerinin sorunsuz bir şekilde entegre edilmesine olanak tanır ve modern bilgisayarlı görü ile üretken yapay zeka boru hatlarında vazgeçilmez bir araç olarak yerini sağlamlaştırır.
 
 
+
