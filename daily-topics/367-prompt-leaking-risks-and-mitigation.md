@@ -150,3 +150,4 @@ else:
 
 ### 6. Sonuç
 Prompt sızıntısı, **Üretken Yapay Zeka güvenliği** alanında kritik bir zafiyeti temsil etmektedir. LLM'ler kritik kurumsal altyapılara derinlemesine entegre edildikçe, temel talimatları koruma zorunluluğu da artmaktadır. Sistem promptu içinde basit davranışsal talimatlara güvenmek, sofistike saldırganlara karşı açıkça yetersiz kalmaktadır. Titiz girdi temizleme, belirleyici arka uç mantığı ve özel koruma modellerini içeren kapsamlı bir güvenlik duruşu benimseyerek kuruluşlar, prompt sızıntısı ile ilişkili riskleri önemli ölçüde azaltabilir ve yapay zeka uygulamalarının güvenli bir şekilde devreye alınmasını sağlayabilirler.
+
