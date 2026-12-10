@@ -178,3 +178,4 @@ Hinge kaybı, Destek Vektör Makineleri içinde genelleştirme performansını a
 
 
 
+
