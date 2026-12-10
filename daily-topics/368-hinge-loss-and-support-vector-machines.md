@@ -175,3 +175,4 @@ print("Hesaplanan Sapma Gradyanı:", grad_b)
 
 ## 5. Sonuç
 Hinge kaybı, Destek Vektör Makineleri içinde genelleştirme performansını artıran maksimum marj formülasyonuna öncelik veren temel bir matematiksel mekanizma olarak hizmet eder. Güvenli bir şekilde sınıflandırılmış örnekler üzerinde sıfır ceza uygulama gibi benzersiz özelliği, hesaplama verimliliği ve aykırı değerlere karşı dayanıklılık sağlar. Dahası, hesaplama paradigmaları Üretken Yapay Zekadaki karmaşık mimarilere doğru kaydıkça, marj tabanlı optimizasyonun ve hinge kaybının temel ilkeleri, modern üretken modellemede kararlılığı ve teorik rigorü garanti ederek gelişmiş kayıp fonksiyonlarını etkilemeye devam etmektedir.
+
