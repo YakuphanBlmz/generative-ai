@@ -144,3 +144,4 @@ scheduler = CosineWarmupScheduler(optimizer, warmup_iters=100, max_iters=1000)
 ### 5. Sonuç
 **Isınma ile Kosinüs Azaltma** öğrenme oranı planlayıcısı, karmaşık üretken mimarileri optimize etmek için matematiksel olarak katı ve deneysel olarak kanıtlanmış bir çerçeve sunar. Erken gradyan dinamiklerini istikrara kavuşturmak için kontrollü bir **doğrusal ısınmayı** düz minimumlara yakınsamayı kolaylaştıran pürüzsüz bir **kosinüs azalma** ile birleştirerek, bu planlayıcı hem eğitim kararlılığını hem de nihai genelleştirme yeteneğini maksimize eder. **Üretken Yapay Zeka** modellerinin ölçeği genişlemeye devam ettikçe, bu nitelikteki gelişmiş optimizasyon programları araştırmacılar ve uygulayıcılar için vazgeçilmez araçlar olmaya devam edecektir.
 
+
