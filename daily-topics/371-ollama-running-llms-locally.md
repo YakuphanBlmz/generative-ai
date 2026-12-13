@@ -105,3 +105,4 @@ print(response['message']['content'])
 **Ollama** gibi çerçeveler aracılığıyla **Büyük Dil Modellerini** yerel olarak çalıştırma yeteneği; güvenli, maliyet etkin ve düşük gecikmeli üretken yapay zeka uygulamaları için dönüm noktası niteliğindedir. Gelişmiş nicemleme ve verimli sunucu mimarisi sayesinde devasa sinir ağı mimarilerini tüketici sınıfı donanımlarla buluşturan Ollama; geliştiricilere, araştırmacılara ve kuruluşlara, veri gizliliğinden ödün vermeden veya dış bulut sağlayıcılarına bağımlı kalmadan doğal dil işleme yeteneklerinden yararlanma gücü verir.
 
 
+
