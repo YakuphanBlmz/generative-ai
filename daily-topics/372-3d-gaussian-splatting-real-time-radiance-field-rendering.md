@@ -146,3 +146,4 @@ print("Gauss parametreleri basariyla baslatildi.")
 
 
 
+
