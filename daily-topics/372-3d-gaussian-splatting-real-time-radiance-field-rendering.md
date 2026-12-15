@@ -143,3 +143,4 @@ print("Gauss parametreleri basariyla baslatildi.")
 
 ## 5. Sonuç
 3D Gaussian Splatting, bilgisayar grafikleri ve üretken modelleme alanında dönüştürücü bir dönüm noktasını temsil etmektedir. Sürekli örtük sinirsel alanları, açık bir şekilde optimize edilmiş anizotropik hacimsel ilkel bileşenlerle değiştirerek, oluşturma kalitesi ile hesaplama verimliliği arasındaki boşluğu başarıyla kapatmaktadır. Bu teknik, karmaşık ortamların gerçek zamanlı olarak keşfedilmesini sağlayarak sanal gerçeklik, robotik ve dijital miras koruma alanındaki uygulamalar için yeni yollar açmaktadır. Gelecekteki araştırmaların muhtemelen bellek ayak izini azaltmaya ve seyrek görünüm veri kısıtlamaları altındaki sağlamlığı iyileştirmeye odaklanması beklenmektedir.
+
