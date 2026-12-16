@@ -232,3 +232,4 @@ if __name__ == "__main__":
 ColBERT; verimlilik ile etkinlik arasındaki uzun süredir devam eden gerilimi çözerek sinirsel bilgi erişimi ve üretken yapay zeka hatlarında (pipelines) bir paradigma değişimini temsil eder. Yenilikçi **geç etkileşim** mimarisi sayesinde ColBERT, geleneksel **İki Yönlü Kodlayıcılar**'ın anlamsal darboğazından kaçınırken **Çapraz Kodlayıcılar**'ın aşırı hesaplama yükünü ortadan kaldırır. Sorgu anında etkileşime giren bağlamsallaştırılmış belirteç düzeyindeki temsilleri koruyarak ColBERT, modern endüstriyel arama ve erişim destekli üretim (RAG) uygulamaları için gereken ölçeklenebilirliği korurken çapraz kodlayıcı doğruluğuna yakın sonuçlar elde eder.
 
 
+
