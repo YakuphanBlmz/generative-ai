@@ -177,3 +177,4 @@ print("Matris Faktörizasyonu modeli başarıyla başlatıldı.")
 
 ### 6. Sonuç
 Sonuç olarak, ne Matris Faktörizasyonu ne de Derin Öğrenme, tavsiye sistemleri için evrensel bir çözüm değildir. Matris Faktörizasyonu; hesaplama verimliliği, yorumlanabilirliği ve saf işbirlikçi filtreleme görevlerindeki güçlü performansı sayesinde paha biçilmez bir temel model olmaya devam etmektedir. Buna karşılık, derin öğrenme modelleri; çok modlu yan bilgileri ve karmaşık doğrusal olmayan etkileşimleri barındırarak üstün tahmin gücü ve çok yönlülük sunar ve modern Üretken Yapay Zekanın izlediği yörüngeyle uyum sağlar. Sistem mimarları, bu paradigmaları seçerken veya hibritleştirirken alan kısıtlamalarını, gecikme gereksinimlerini ve veri kullanılabilirliğini dikkatle tartmalıdır.
+
