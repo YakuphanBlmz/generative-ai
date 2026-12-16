@@ -180,3 +180,4 @@ Sonuç olarak, ne Matris Faktörizasyonu ne de Derin Öğrenme, tavsiye sistemle
 
 
 
+
