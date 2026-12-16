@@ -233,3 +233,4 @@ ColBERT; verimlilik ile etkinlik arasındaki uzun süredir devam eden gerilimi �
 
 
 
+
