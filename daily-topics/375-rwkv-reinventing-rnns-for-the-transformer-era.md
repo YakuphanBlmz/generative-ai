@@ -189,3 +189,4 @@ class SimpleRWKVInference(nn.Module):
 
 RWKV, üretken modelleme alanında derin bir paradigma değişimini temsil etmekte ve Transformer mimarisinin mutlak üstünlüğüne başarıyla meydan okumaktadır. Modern derin öğrenme donanımının paralel eğitim verimliliğini, yinelenen mimarilerin sabit bellekle çıkarım yapma özelliğiyle birleştiren RWKV, karesel dikkat mekanizmalarıyla ilişkili ölçeklenebilirlik duvarını aşmaktadır. Yapay zeka alanı daha uzun bağlam pencereleri ve uç cihazlarla uyumlu dağıtımlar talep etmeye devam ettikçe, RWKV gibi mimariler yeni nesil temel modeller için son derece uygun ve hesaplama açısından zarif bir yol sunmaktadır.
 
+
