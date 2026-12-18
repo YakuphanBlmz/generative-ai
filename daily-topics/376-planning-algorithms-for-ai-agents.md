@@ -152,3 +152,4 @@ if __name__ == "__main__":
 
 Planlama algoritmaları, pasif dilsel akıcılık ile aktif, hedefe yönelik özerklik arasındaki boşluğu dolduran, modern üretken yapay zeka ajanlarının bilişsel omurgasını temsil eder. Klasik arama sezgisellerini, hiyerarşik görev ayrıştırmasını ve gelişmiş ipucu verme (prompt engineering) paradigmalarını birleştirerek çağdaş ajanlar karmaşık, dinamik ortamlarda gezinebilir. Araştırma ilerledikçe, biçimsel doğrulama ve pekiştirmeli öğrenmenin entegrasyonu bu planlama mekanizmalarını daha da iyileştirecek, daha güvenli, daha güvenilir ve yüksek düzeyde otonom yapay zeka sistemlerinin önünü açacaktır.
 
+
