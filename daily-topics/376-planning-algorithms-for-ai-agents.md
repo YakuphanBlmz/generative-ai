@@ -154,3 +154,4 @@ Planlama algoritmaları, pasif dilsel akıcılık ile aktif, hedefe yönelik öz
 
 
 
+
