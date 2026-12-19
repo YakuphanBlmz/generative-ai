@@ -137,3 +137,4 @@ if simulator.evaluate_retrieval_need(prompt_text):
 Self-RAG, dil modellerine öz-yansıtma yetenekleri kazandırarak **Bilgi Temelli Üretim** alanında önemli bir paradigma değişimini temsil eder. Yansıtma belirteçlerinin stratejik kullanımı sayesinde model, bilgi çekme davranışını dinamik olarak uyarlar ve kendi çıktılarını olgusal tutarlılık ve ilgililik açısından eleştirel bir şekilde değerlendirir. Bu metodoloji, gereksiz bilgi çekmelerden kaynaklanan halüsinasyonları ve hesaplama yükünü azaltmakla kalmaz, aynı zamanda son derece güvenilir ve şeffaf yapay zeka sistemleri oluşturmak için sağlam bir temel oluşturur.
 
 
+
