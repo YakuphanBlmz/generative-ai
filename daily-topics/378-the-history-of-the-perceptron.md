@@ -153,3 +153,4 @@ if __name__ == "__main__":
 
 ## 7. Sonuç
 Algılayıcının tarihi, bilimsel ilerlemenin döngüsel doğasını yansıtmaktadır. 1950'lerdeki iyimser başlangıcından 1960'ların sonundaki titiz matematiksel eleştirisine ve nihayetinde derin öğrenme çerçeveleri içindeki modern yeniden doğuşuna kadar algılayıcı, hesaplamalı öğrenme teorisinin gücünün bir kanıtı olmaya devam etmektedir. Tarihsel evrimini anlamak, yapay zekanın ve üretken sistemlerin mevcut manzarasını kavramak için esastır.
+
