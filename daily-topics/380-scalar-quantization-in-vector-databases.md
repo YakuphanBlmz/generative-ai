@@ -130,3 +130,4 @@ print("Elde edilen sıkıştırma: Bellek kapladığı alanda 4 kat azalma.")
 
 ### 5. Sonuç
 **Skaler Nicemleme**, modern **vektör veritabanlarının** mimarisinde vazgeçilmez bir optimizasyon tekniğidir. Bellek sıkıştırma, hesaplama verimliliği ve erişim doğruluğu arasında hesaplanmış bir denge kurarak **Üretken Yapay Zeka** uygulamalarının ölçeklenebilir bir şekilde dağıtılmasını sağlar. Modeller giderek daha büyük gömme alanları üretmeye devam ettikçe, nicemleme stratejileri yüksek performanslı vektör arama mühendisliğinin ön saflarında kalmaya devam edecektir.
+
