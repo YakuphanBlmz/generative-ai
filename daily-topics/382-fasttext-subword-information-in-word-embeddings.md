@@ -148,3 +148,4 @@ print("OOV kelime icin vektor boyutu:", vector_oov.shape)
 
 ## 5. Sonuç
 FastText, izole edilmiş belirteç temsilleri ile alt sözcüksel morfoloji arasındaki boşluğu doldurarak **kelime gömmelerinin** evriminde sağlam bir kilometre taşı oluşturmuştur. Kelimeleri örtüşen karakter n-gramlarına ayırarak, yaygın **Kelime Dağarcığı Dışı** ikilemini çözmüş ve morfolojik olarak farklı dillerde anlamsal genelleştirmeyi geliştirmiştir. Hesaplama verimliliği ve teorik zarafeti, modern doğal dil işleme boru hatlarında ve temel üretken mimarilerde kalıcı geçerliliğini garanti etmektedir.
+
