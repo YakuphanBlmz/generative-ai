@@ -152,3 +152,4 @@ FastText, izole edilmiş belirteç temsilleri ile alt sözcüksel morfoloji aras
 
 
 
+
