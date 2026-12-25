@@ -187,3 +187,4 @@ if __name__ == "__main__":
 
 ## 5. Sonuç
 **Uzmanların Karışımı** paradigması, yüksek performanslı üretken modellerin tasarımında kritik bir evrimi temsil eder ve model kapasitesi ile hesaplama harcaması arasındaki tarihsel ikiliği etkili bir şekilde çözer. Rigoröz matematiksel formülasyon, uyarlanabilir yönlendirme ve dikkatli yük dengeleme mekanizmaları sayesinde, **Grok** gibi mimariler, doğrusal hesaplama cezalarına katlanmadan aşırı parametre ölçeklendirmenin faydalarından yararlanır. Yapay zeka ölçek ve verimliliğin sınırlarını zorlamaya devam ettikçe, seyrek yönlendirme metodolojileri kuşkusuz yeni nesil akıllı sistemlerin geliştirilmesinin temelini oluşturmaya devam edecektir.
+
