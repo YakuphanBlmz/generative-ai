@@ -111,3 +111,4 @@ print("Hesaplanan Türevler:", gradients)
 JAX, sayısal hesaplama ve makine öğrenmesi araştırmalarının yürütülme biçiminde bir paradigma değişimini temsil eder. Otomatik türevi durumlu yürütme grafiklerinden ayırarak ve XLA derleyicisi ile sıkı bir şekilde entegre olarak JAX, son derece hızlı, esnek ve matematiksel olarak saf bir ortam sunar. Birleştirilebilir dönüşümleri (`grad`, `jit`, `vmap` ve `pmap`), araştırmacıların minimum kalıp kod (boilerplate) ve maksimum hesaplama verimliliği ile karmaşık üretken modeller ve optimizasyon algoritmaları oluşturmasını sağlar. Üretken Yapay Zeka talepleri artmaya devam ettikçe, JAX'ın temel mimarisi onu gelecekteki gelişmeler için vazgeçilmez bir araç haline getirmektedir.
 
 
+
