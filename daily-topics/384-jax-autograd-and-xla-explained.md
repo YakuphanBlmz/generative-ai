@@ -116,3 +116,4 @@ JAX, sayısal hesaplama ve makine öğrenmesi araştırmalarının yürütülme 
 
 
 
+
