@@ -150,3 +150,4 @@ Siamese Ağları, modern Üretken Yapay Zeka ve NLP sistemleri içinde cümle be
 
 
 
+
