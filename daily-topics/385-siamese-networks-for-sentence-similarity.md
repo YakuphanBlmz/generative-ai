@@ -147,3 +147,4 @@ class SimpleSiameseSentenceEncoder(nn.Module):
 ### 5. Sonuç
 
 Siamese Ağları, modern Üretken Yapay Zeka ve NLP sistemleri içinde cümle benzerliğini ölçmek için zarif ve hesaplama açısından verimli bir çerçeve sağlar. Paylaşılan ağırlıkları ve özelleştirilmiş metrik öğrenme hedeflerini kullanarak bu mimariler, karmaşık metinsel girdileri anlamsal açıdan zengin vektör uzaylarına dönüştürür. Bu yetenek; anlamsal metinsel benzerlik (STS) kıyaslamalarından devasa ölçekli bilgi erişimine ve gelişmiş belge kümeleme görevlerine kadar uzanan ileri düzey uygulamaların temelini oluşturur.
+
