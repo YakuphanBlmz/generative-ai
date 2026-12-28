@@ -120,3 +120,4 @@ def initialize_gaussian_parameters(num_points: int) -> dict:
 
 ### 5. Sonuç
 3D Gaussian Splatting, bilgisayar grafiklerinde ve üretken sahne temsilinde dönüştürücü bir dönüm noktasını temsil eder. Sahne temsilini sürekli sinir ağı çıkarımından ayırarak ve açık nokta tabanlı ilkellerden yararlanarak, yüksek doğruluklu sinirsel işleme ile gerçek zamanlı etkileşimli performans arasındaki boşluğu doldurur. Gelecekteki araştırma yönlerinin, dinamik sahneler için zamansal tutarlılığı ve uç cihazda dağıtım için bellek ayak izi sıkıştırmasını incelemesi muhtemeldir.
+
