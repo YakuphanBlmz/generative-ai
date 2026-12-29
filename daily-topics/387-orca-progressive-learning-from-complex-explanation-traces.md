@@ -123,3 +123,4 @@ print(sample.format_training_sample())
 
 ### 5. Sonuç
 Orca, açık kaynaklı dil modellerinin evriminde önemli bir dönüm noktasını temsil etmektedir. Paradigmayı basit taklitçilikten **karmaşık açıklama izlerinden aşamalı öğrenmeye** kaydıran bu metodoloji, daha küçük modellere daha önce yalnızca devasa tescilli sistemlere ait olan gelişmiş akıl yürütme becerilerini başarıyla kazandırmaktadır. Bu çalışma, yalnızca zengin damıtma verilerinin muazzam değerini vurgulamakla kalmaz, aynı zamanda verimli ve yüksek yetenekli yapay zeka mimarilerinin gelecekteki gelişim için ölçeklenebilir bir taslak sunar.
+
