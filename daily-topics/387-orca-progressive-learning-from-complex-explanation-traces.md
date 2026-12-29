@@ -127,3 +127,4 @@ Orca, açık kaynaklı dil modellerinin evriminde önemli bir dönüm noktasın�
 
 
 
+
