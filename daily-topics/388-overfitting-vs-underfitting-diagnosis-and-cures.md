@@ -220,3 +220,4 @@ print(f"Aşırı Uyumlu Model Eğitim MSE Değeri: {train_mse:.5f}")
 Doğrulama metriklerinin titizlikle izlenmesi, güçlü **düzenlileştirme** çerçevelerinin uygulanması ve **yanlılık-varyans dengeleşimi** ilkelerine bağlı kalınması yoluyla uygulayıcılar, çeşitli ve daha önce görülmemiş operasyonel ortamlarda yüksek doğruluk oranını koruyan modeller tasarlayabilirler.
 
 
+
