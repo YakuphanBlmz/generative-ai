@@ -218,3 +218,4 @@ print(f"Aşırı Uyumlu Model Eğitim MSE Değeri: {train_mse:.5f}")
 **Aşırı uyum** ve **eksik uyum** arasındaki ikilemi yönetmek, sağlam makine öğrenmesi ve üretken mimarilerin devreye alınmasında temel bir yetkinlik olmaya devam etmektedir. **Eksik uyum**, yapısal yetersizlik nedeniyle sinyali yakalayamama başarısızlığına işaret ederken; **aşırı uyum**, aşırı parametre esnekliğinin tetiklediği gürültüye aşırı uyum sağlamayı yansıtır.
 
 Doğrulama metriklerinin titizlikle izlenmesi, güçlü **düzenlileştirme** çerçevelerinin uygulanması ve **yanlılık-varyans dengeleşimi** ilkelerine bağlı kalınması yoluyla uygulayıcılar, çeşitli ve daha önce görülmemiş operasyonel ortamlarda yüksek doğruluk oranını koruyan modeller tasarlayabilirler.
+
