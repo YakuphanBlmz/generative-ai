@@ -110,3 +110,4 @@ print(f"Kodlanmış Kaynak Belirteçleri: {encoded_ids}")
 ## 5. Sonuç
 Sonuç olarak, İstatistiki Makine Çevirisi olasılık dağılımlarını ve hizalama modellerini kullanarak veriye dayalı dilbilimin temel taşlarını döşerken, Sinirsel Makine Çevirisi bu alanı kökten devrimleştirmiştir. Sürekli temsilleri, derin sinirsel mimarileri ve küresel dikkat mekanizmalarını kaldıraç olarak kullanan NMT, öbek tabanlı SMT'nin doğasında bulunan sınırlılıkların üstesinden gelmektedir. Üstün anlamsal kavrama ve akıcılık sağlayarak, modern Üretken Yapay Zeka çeviri görevlerindeki standart metodoloji statüsünü pekiştirmektedir.
 
+
