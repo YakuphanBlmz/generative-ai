@@ -239,3 +239,4 @@ Makine öğrenimi sistemleri kritik altyapılarda ve toplumsal karar alma süre�
 
 **LIME**, karar sınırına yerel olarak yaklaşarak hesaplama açısından verimli, tamamen modelden bağımsız bir yaklaşım sağlarken; **SHAP**, işbirlikçi oyun teorisine dayanan ve tutarlılık ile yerel doğruluğu garanti eden matematiksel olarak titiz bir temel sunar. Her iki çerçevenin teorik temellerini ve pratik yürütülmesini anlamak, veri bilimcilere ve araştırmacılara modelleri doğrulamak, hatalarda hata ayıklamak ve son kullanıcılarla güven inşa etmek için gerekli araçları sağlar.
 
+
