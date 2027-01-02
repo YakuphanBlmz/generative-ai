@@ -247,3 +247,4 @@ Makine öğrenimi sistemleri kritik altyapılarda ve toplumsal karar alma süre�
 
 
 
+
